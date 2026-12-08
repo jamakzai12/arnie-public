@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>the x to linkedin to email workflow</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: #1a1a1a;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+    }
+    article {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 0.5rem;
+    }
+    h1 {
+      font-size: 1.7rem;
+      line-height: 1.25;
+      font-weight: 650;
+      margin: 0 0 1rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      line-height: 1.3;
+      font-weight: 650;
+      margin: 2rem 0 0.6rem;
+    }
+    p, li { font-size: 1.05rem; }
+    p { margin: 0 0 1rem; }
+    ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+    li + li { margin-top: 0.35rem; }
+    pre {
+      background: #f6f6f4;
+      border: 1px solid #e4e4e4;
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+      margin: 0 0 1rem;
+      overflow-x: auto;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    footer {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 2.5rem;
+      color: #5c5c5c;
+      font-size: 0.85rem;
+    }
+    footer a { color: #5c5c5c; }
+  </style>
+</head>
+<body>
+  <article>
+    <h1>the x to linkedin to email workflow</h1>
+    <p>this is the workflow we used to build a launch list in arnies: find people posting about something they just built, match them to linkedin, find a work email, and open with their post.</p>
+    <p>our x campaigns got 3 positive replies from 249 people. our best other list got 1 from 420. those are our results, so test the workflow on your own market.</p>
+
+    <h2>what you need</h2>
+    <ul>
+      <li>arnies</li>
+      <li>a description of your market and the products or launches you want to find</li>
+      <li>your offer and who it helps</li>
+      <li>a place to review the resulting leads and campaign</li>
+    </ul>
+    <p>replace the [blanks] in each prompt with your own details. before a run, arnies shows you 10 rows and the cost first. nothing sends until you approve.</p>
+
+    <h2>find launch posts on x</h2>
+    <p>we found 2,316 people posting about products they had just built.</p>
+    <pre><code>find people on x posting about a product they recently built or launched in [market]. look for posts about [product types or keywords]. save the post and any public profile details for review.</code></pre>
+
+    <h2>filter for real founders</h2>
+    <p>ai read the posts and dropped brands and noise, leaving 461 real founders.</p>
+    <pre><code>read the posts in [list]. keep people who appear to be founders or builders who recently launched a product relevant to [market]. remove brand accounts, unrelated posts, and noise. include a short reason for each decision.</code></pre>
+
+    <h2>match people to linkedin</h2>
+    <p>we kept only high-confidence linkedin matches, leaving 122.</p>
+    <pre><code>match the people in [filtered list] to their linkedin profiles using their public x profiles, posts, product details, and other available evidence. keep only high-confidence matches. show the evidence for each match and mark uncertain ones for review.</code></pre>
+    <p>this is the hard part. an x profile may give you a handle without a clear name, company, or email. a similar name alone isnt enough to know youve found the right person. check the post, product, and profile details together, and leave uncertain matches out.</p>
+
+    <h2>find and check work emails</h2>
+    <p>we found 53 work emails and emailed 51 people.</p>
+    <pre><code>find and verify a work email for each high-confidence match in [matched list]. use the person's current company and available public evidence. mark emails that cant be verified for review and leave them out of the send-ready list.</code></pre>
+
+    <h2>write the outreach</h2>
+    <p>open with the post that made the person relevant, then connect it to your offer. review the message and the send-ready list before approving anything.</p>
+    <pre><code>draft a short cold email for each person in [verified list]. open with their launch post using the pattern "saw your tweet about launching [product]..." and connect it naturally to [offer] for [audience]. use only details supported by the post or profile, and prepare the campaign for my review.</code></pre>
+    <p>arnies shows you 10 rows and the cost first. nothing sends until you approve.</p>
+  </article>
+  <footer>
+    <a href="https://x.com/itzSaasified">https://x.com/itzSaasified</a>
+  </footer>
+</body>
+</html>
