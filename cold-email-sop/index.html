@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>the cold email sop</title>
+  <meta name="description" content="The cold email setup and run order: domains, inboxes, warmup, placement test, list, copy, follow ups.">
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: #1a1a1a;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+    }
+    article {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 0.5rem;
+    }
+    h1 {
+      font-size: 1.7rem;
+      line-height: 1.25;
+      font-weight: 650;
+      margin: 0 0 1rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      line-height: 1.3;
+      font-weight: 650;
+      margin: 2rem 0 0.6rem;
+    }
+    p, li { font-size: 1.05rem; }
+    p { margin: 0 0 1rem; }
+    ul, ol { margin: 0 0 1rem; padding-left: 1.25rem; }
+    li + li { margin-top: 0.35rem; }
+    pre {
+      background: #f6f6f4;
+      border: 1px solid #e4e4e4;
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+      margin: 0 0 1rem;
+      overflow-x: auto;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .tablewrap { overflow-x: auto; margin: 0 0 1rem; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.97rem; }
+    th, td { border: 1px solid #e4e4e4; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+    th { background: #f6f6f4; }
+    a { color: #0b57d0; word-break: break-word; }
+    ul.checks { list-style: none; padding-left: 0; }
+    ul.checks li { display: flex; gap: 0.55rem; align-items: flex-start; }
+    ul.checks li span.box { flex: 0 0 1.05rem; height: 1.05rem; margin-top: 0.28rem; border: 1.5px solid #1a1a1a; border-radius: 3px; }
+    footer {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 2.5rem;
+      color: #5c5c5c;
+      font-size: 0.85rem;
+    }
+    footer a { color: #5c5c5c; }
+    @media print {
+      @page { size: A4; margin: 10mm; }
+      body { font-size: 8.6pt; line-height: 1.3; }
+      article { max-width: none; padding: 0; }
+      h1 { font-size: 14pt; margin: 0 0 4pt; }
+      h2 { font-size: 9.5pt; margin: 6pt 0 2pt; break-after: avoid; }
+      p, li { font-size: 8.6pt; margin-bottom: 3pt; }
+      ul.checks { margin: 0 0 2pt; }
+      li + li { margin-top: 1pt; }
+      ul.checks li span.box { height: 8pt; flex-basis: 8pt; margin-top: 1pt; }
+      .cols { column-count: 2; column-gap: 12mm; }
+      .cols > section { break-inside: avoid; }
+      footer { display: none; }
+      a { color: #1a1a1a; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <article>
+<h1>the cold email sop</h1>
+<p>this is the order i set up and run cold email in: domains, inboxes, warmup, a placement test, the list, the copy, the follow ups, then what to do when replies drop.</p>
+<p>in a lot of our campaigns we get 2 to 8% positive replies. 8% is the outliers, the best campaigns, not a flat rate. we book 50-100 calls a month in strong months. those are our numbers, so test everything here on your own market.</p>
+<p>use it as a checklist. work top to bottom and dont skip a step because it looks boring. the boring steps are where most dead campaigns die.</p>
+<h2>the rule that runs all of it</h2>
+<p>when replies are low, fix things in this order:</p>
+<ol>
+<li>offer</li>
+<li>who you send to</li>
+<li>the email</li>
+</ol>
+<p>and change one thing at a time, so you know what fixed it.</p>
+<p>when replies were fine and then drop, the order flips. check the technical side first: inboxes, then spintax, then targeting, then copy. most of the time the emails stopped landing, and no copy rewrite fixes that.</p>
+<h2>1. write the offer before you buy anything</h2>
+<p>if you cant say who it helps and what they get in one line, cold email wont fix it.</p>
+<p>write it as: who it is for, the problem, what they get, and what you ask them to do next. the ask should be something they get, not "a quick call". more on that in step 9.</p>
+<h2>2. domains</h2>
+<ul>
+<li>send cold email from lookalike domains only. never from your main domain. your main domain carries real mail (customers, invoices, your own team) and a reputation problem on a sending domain must never reach it.</li>
+<li>run three inboxes per domain.</li>
+<li>every sending domain must open a real website. a parking page on a sending domain looks like spam infrastructure. forward the root and the www version to your real site, on both http and https, and open all four combinations yourself to check they land on your site.</li>
+<li>keep brands separate. one brand's domains send that brand's mail. an inbox that has ever sent one brand's campaigns never gets reused for another brand.</li>
+<li>you log in to the registrar and you pay. dont hand registrar logins to a supplier.</li>
+</ul>
+<h2>3. inboxes</h2>
+<ul>
+<li>we use Google Workspace mailboxes. google caps each workspace user at 2,000 messages a day (google says limits can change without notice). that is a ceiling, not a target. cold sending volume should sit far below it.</li>
+<li>if a supplier sets the mailboxes up for you, they will ask for your sequencer login so they can upload them. decline. connect the mailboxes to your sequencer yourself, or make a scoped account for the supplier that you can revoke. never put a password or an api key in an email body. if you already did, change it.</li>
+<li>capacity is not permission. owning 30 inboxes doesnt mean you send 30 inboxes worth of email. you approve a volume per campaign.</li>
+</ul>
+<h2>4. dns: spf, dkim, dmarc</h2>
+<p>set all three on every sending domain before warmup starts.</p>
+<ul>
+<li>SPF: one record that lists who may send for the domain.</li>
+<li>DKIM: the signing key your mailbox provider gives you.</li>
+<li>DMARC: a record at _dmarc.yourdomain with at least p=none.</li>
+</ul>
+<p>what the big inboxes say publicly (links at the bottom):</p>
+<ul>
+<li>Gmail: since 1 February 2024 every sender needs SPF or DKIM. anyone sending 5,000+ messages a day to Gmail needs SPF, DKIM and DMARC, and one click unsubscribe on marketing mail. keep your spam rate in Postmaster Tools under 0.3%.</li>
+<li>Yahoo: the same bulk sender rules, spam rate under 0.3%, unsubscribes honoured within 2 days.</li>
+<li>Outlook.com, Hotmail and Live: from 5 May 2025, senders of 5,000+ a day need SPF, DKIM and DMARC at p=none or stricter.</li>
+</ul>
+<p>you will send far less than 5,000 a day from any one domain, but those are the rules the filters are built around, so meet them anyway.</p>
+<p>check the records after you write them. one thing that bit us: an SPF record that looked right but had a non-breaking space before the final ~all. it failed SPF across a batch of our domains and we only caught it in an inbox audit. paste the record in as plain text, then run it through a lookup tool and read the result. check again any time you change nameservers.</p>
+<h2>5. warmup</h2>
+<ul>
+<li>connect the inboxes to your sequencer and switch warmup on. expect 14 to 21 days.</li>
+<li>we treat an inbox as ready after 21 or more actual warmup days and a 7 day warmup health of at least 95%.</li>
+<li>a warmup score is not inbox placement. a score near 100% only proves the warmup network is swapping mail. it says nothing about whether your real emails reach real inboxes.</li>
+<li>use more than one warmup provider if you can.</li>
+<li>keep spares. before the first send, keep about half as many extra inboxes warming for up to three weeks. when inboxes start dying, you swap in warm ones that day instead of waiting three weeks.</li>
+</ul>
+<h2>6. the placement test</h2>
+<p>do this before you attach any inbox to a campaign.</p>
+<ol>
+<li>send a real email (your actual copy, with a placeholder name) from the inbox to a Gmail address and an Outlook address that you own.</li>
+<li>check where it landed: inbox, promotions, spam.</li>
+<li>reply from each. check the reply reaches the sending inbox and shows in your sequencer.</li>
+<li>run an inbox placement test tool across the domain. we use InboxKit for this.</li>
+</ol>
+<p>if it lands in spam, the inbox is not ready, however good the warmup score is.</p>
+<h2>7. the daily gate</h2>
+<p>an inbox sends today only if it passes all of these. this is the gate we run on our own inboxes:</p>
+<ul>
+<li>status is active and warmup is running</li>
+<li>7 day warmup health at 97% or better</li>
+<li>7 day spam at 3% or lower</li>
+<li>3 day bounce under 5%</li>
+<li>SPF passes</li>
+</ul>
+<p>pause an inbox when its campaign bounce rate reaches 5% of its sends. check the list before you put it back.</p>
+<h2>8. the list</h2>
+<p>the full workflow is in the <a href="../list-building-workflow/">list building workflow</a>. the short version for this sop:</p>
+<ul>
+<li>only send to emails that came back valid. skip invalid, catch-all and unknown.</li>
+<li>dedupe against everyone you have already emailed, your customers, your competitors and anyone who opted out.</li>
+<li>rate every company for fit before you pay to find emails. only clear mismatches get dropped, everything else goes ahead.</li>
+<li>the person must be in the right role, at the right company, today. an email being findable is not proof they are a valid prospect.</li>
+</ul>
+<h2>9. the copy</h2>
+<p><strong>first three lines.</strong> these show in the inbox preview before anyone opens it.</p>
+<ul>
+<li>line 1: something true about them. not "hope you're well". example: "saw you're hiring 3 recruiters in Leeds."</li>
+<li>line 2: the problem that comes with that fact, in their words, before anything about you. example: "new recruiters need people to call on day one, and building that list by hand takes a week."</li>
+<li>line 3: what you do, as what it does for them. your name can wait for the signature.</li>
+</ul>
+<p>(example rewrite with made up names, not a sent email of ours.)</p>
+<p><strong>the rest of the rules we write by:</strong></p>
+<ul>
+<li>one idea per email, in plain buyer language. a concrete consequence beats "save time" or "grow revenue".</li>
+<li>60 to 90 words is a good place to start for a simple cold email. cut filler before you cut useful detail. no word count guarantees replies, so test it.</li>
+<li>the subject says what the email is about and matches the body. about seven words is a fair starting point. no fake "Re:", no fake urgency.</li>
+<li>one ask. swap "quick call?" for something they get: "want me to send you 10 companies that fit your offer, and why i picked each one?" or "i wrote a first cold email for your new product, want me to send it over?" keep the call for after they have seen something worth talking about.</li>
+<li>no video and no link in the first email. put one relevant example in the text instead.</li>
+<li>one personal opening line at most, two sentences max: what they do or said, then why that makes your offer useful. if you have no real fact, send the plain version with no line. a fact that doesnt connect to your offer ("congrats on the new office") is decoration. a guess about their pain ("your team must be overwhelmed") is a claim you cant back up. cut both.</li>
+<li>only offer what you can actually give. dont call an idea a report, and dont promise a free audit nobody asked for.</li>
+<li>hiring, a launch or a funding round tells you something changed. it does not tell you what hurts.</li>
+</ul>
+<p><strong>merge tag check.</strong> before you activate, open the saved emails inside the sender tool and read them. we once caught a campaign, saved and set to start, where the name fields would have printed as the literal words first_name and company_name because the curly braces were stripped on the way in. nothing had sent yet. send yourself a test with a real lead row, and read it.</p>
+<h2>10. the sequence and the follow ups</h2>
+<ul>
+<li>keep it short. a campaign we set up recently had four emails. i dont have a logged gap between emails that beats the others, so dont trust anyone's universal number, including mine. pick waits that give a person time to see it, then test.</li>
+<li>every follow up has to add something: a relevant proof point, a useful comparison, an answer to a likely objection, or a different consequence of the same problem. "just checking in" isnt a reason to reply.</li>
+<li>if you cant name what a follow up adds, delete it and run a shorter sequence.</li>
+<li>put the waits and the sending window in the sequencer's campaign settings.</li>
+<li>stop the whole sequence the moment anyone replies, and stop it if they decline.</li>
+<li>a follow up that is only the first email again is worse than no follow up.</li>
+</ul>
+<h2>11. launch</h2>
+<ol>
+<li>read the first 10 rows and their drafted emails yourself before anything sends.</li>
+<li>check each one: right person, right company, fact is true, merge tags render.</li>
+<li>start small. widen only after the first batch looks right.</li>
+<li>set the volume per campaign yourself. dont let the number of inboxes you own set it.</li>
+</ol>
+<h2>12. read your replies</h2>
+<p>read your last 20 replies and find the line you see most.</p>
+<ul>
+<li>mostly out of office, or nothing at all: people may not be seeing it. rule this out first. send the email to a Gmail and an Outlook address you own and see if it lands.</li>
+<li>"not interested" or "we already have something": they understood and dont want it. that's the offer. ask the next 5 who say no: "was it the timing, or is this just not something you need?"</li>
+<li>"not my area" or "we're too small": it reached the wrong people. that's the list. put 10 of them next to your best 3 customers and compare job title and company size.</li>
+<li>"what is this?" or "what do you actually do?": they couldn't tell what you offer. that's the copy. read your first 2 lines to someone outside your industry and ask what you sell.</li>
+</ul>
+<p>fix in this order: offer, then who you send to, then the email.</p>
+<h2>13. answer a positive reply</h2>
+<p>someone writes "sounds interesting, how does it work?"</p>
+<ul>
+<li>dont send "thanks for getting back to me" and a calendar link. their question is still open, and they have to leave the email, find a slot and remember why they said yes.</li>
+<li>answer what they asked, in one line.</li>
+<li>offer two real times in their time zone, so they can reply with one word.</li>
+<li>put your calendar link last, as the backup.</li>
+</ul>
+<p>if they book and dont turn up, the usual causes are: the invite doesnt say why they booked ("your 10 best fit companies, 15 min" beats "intro call"), the call is too far away, nobody messaged them the day before, the invite went to spam, or you chased them with guilt. send one easy note with two new times: "no worries, missed you today. tuesday 10 or thursday 3?"</p>
+<h2>14. when replies drop</h2>
+<p>check in this order. dont touch the copy first.</p>
+<ol>
+<li>inboxes: are the emails landing in spam? run the placement test again.</li>
+<li>if they are, swap in warm spare inboxes. you kept them warming for exactly this.</li>
+<li>spintax and other variables that can hurt placement.</li>
+<li>targeting.</li>
+<li>copy. only now, and test new angles that offer the same thing a different way.</li>
+</ol>
+<h2>the legal minimum</h2>
+<p>this is not legal advice. the US CAN-SPAM Act has no business to business exception. in short: dont fake the from line or the subject, give a working way to opt out, honour opt outs within 10 business days, and include a valid postal address. check the rules where your recipients live (the UK and EU have their own).</p>
+<h2>sources</h2>
+<p>public facts used above, all read on 9 December 2026:</p>
+<ul>
+<li>Gmail email sender guidelines: <a href="https://support.google.com/a/answer/81126">https://support.google.com/a/answer/81126</a></li>
+<li>Gmail sending limits in Google Workspace: <a href="https://support.google.com/a/answer/166852">https://support.google.com/a/answer/166852</a></li>
+<li>Yahoo sender best practices: <a href="https://senders.yahooinc.com/best-practices/">https://senders.yahooinc.com/best-practices/</a></li>
+<li>Microsoft, Outlook requirements for high volume senders (2 April 2025): <a href="https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730">https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730</a></li>
+<li>FTC, CAN-SPAM Act compliance guide for business (published 9 August 2023): <a href="https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business">https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business</a></li>
+</ul>
+<p>everything else is how we run it, from our own notes. the example emails use made up names.</p>
+<p>the one page version of the setup steps: <a href="../deliverability-checklist/">pre-launch deliverability checklist</a>.</p>
+  </article>
+  <footer>
+    by <a href="https://x.com/itzSaasified">@itzSaasified</a> &middot; <a href="https://www.arnies.ai">arnies.ai</a>
+  </footer>
+</body>
+</html>
