@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>our agent setup for outbound</title>
+  <meta name="description" content="How our outbound runs on a few systems with clear jobs: the lanes, where everything lives, how a draft goes out, and the weekly routines. A human approves every draft.">
+  <meta property="og:title" content="our agent setup for outbound">
+  <meta property="og:description" content="How our outbound runs on a few systems with clear jobs: the lanes, where everything lives, how a draft goes out, and the weekly routines. A human approves every draft.">
+  <meta property="og:image" content="https://jamakzai12.github.io/arnie-public/agent-setup/post-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: #1a1a1a;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+    }
+    article {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 0.5rem;
+    }
+    h1 {
+      font-size: 1.7rem;
+      line-height: 1.25;
+      font-weight: 650;
+      margin: 0 0 1rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      line-height: 1.3;
+      font-weight: 650;
+      margin: 2rem 0 0.6rem;
+    }
+    p, li { font-size: 1.05rem; }
+    p { margin: 0 0 1rem; }
+    ul, ol { margin: 0 0 1rem; padding-left: 1.25rem; }
+    li + li { margin-top: 0.35rem; }
+    pre {
+      background: #f6f6f4;
+      border: 1px solid #e4e4e4;
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+      margin: 0 0 1rem;
+      overflow-x: auto;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .tablewrap { overflow-x: auto; margin: 0 0 1rem; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.97rem; }
+    th, td { border: 1px solid #e4e4e4; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+    th { background: #f6f6f4; }
+    img { display: block; max-width: 100%; height: auto; margin: 0.5rem 0 1.25rem; border: 1px solid #e4e4e4; border-radius: 8px; }
+    a { color: #0b57d0; word-break: break-word; }
+    footer {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 2.5rem;
+      color: #5c5c5c;
+      font-size: 0.85rem;
+    }
+    footer a { color: #5c5c5c; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>our agent setup for outbound</h1>
+<p>this is the setup that runs our outbound and our content every day. it is a handful of systems with clear jobs, plus a person who says yes or no. not a hundred agents.</p>
+<p>the one rule that holds it together: a human approves every draft before it goes out. nothing below changes that.</p>
+<a href="system-map.png"><img src="system-map.png" alt="how the systems and lanes fit together" width="1600" loading="lazy"></a>
+<h2>the systems and their jobs</h2>
+<div class="tablewrap">
+<table>
+<thead>
+<tr>
+<th>system</th>
+<th>its job</th>
+<th>what it never does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Grok Bot</td>
+<td>the business orchestrator. runs the agents and keeps every lane moving</td>
+<td>approve its own work</td>
+</tr>
+<tr>
+<td>Claude Code</td>
+<td>writes the code, plans the work, does the research and builds the data</td>
+<td>ship without review</td>
+</tr>
+<tr>
+<td>Claude Opus</td>
+<td>drafts the posts</td>
+<td>publish</td>
+</tr>
+<tr>
+<td>humanizer</td>
+<td>passes or fails each draft</td>
+<td>post, or fix the draft itself</td>
+</tr>
+<tr>
+<td>Codex</td>
+<td>the reviewer. nothing ships until Codex has checked it</td>
+<td>write the thing it reviews</td>
+</tr>
+<tr>
+<td>Airtable</td>
+<td>holds every account, draft and campaign, and the status of each</td>
+<td>hold the rules (those live in GitHub)</td>
+</tr>
+<tr>
+<td>Arnie</td>
+<td>holds the GTM context, so an agent gets all of a campaign's context in one tool call</td>
+<td>decide what gets sent</td>
+</tr>
+<tr>
+<td>GitHub</td>
+<td>stores the docs and the skill files every agent reads</td>
+<td>hold live records</td>
+</tr>
+<tr>
+<td>a human</td>
+<td>approves every draft before it goes out</td>
+<td>get skipped</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>the lanes</h2>
+<p>each lane is one area of work with its own skill file and its own queue. Grok Bot runs them side by side.</p>
+<ul>
+<li><strong>X.</strong> drafts posts from our interviews and research and puts them in the queue for review.</li>
+<li><strong>LinkedIn content.</strong> drafts LinkedIn posts from the same sources and sends them through the same review.</li>
+<li><strong>LinkedIn ops.</strong> gets accounts ready, connects the ones that pass every check and builds the campaigns. the full setup is in <a href="../linkedin-outreach-system/">our LinkedIn outreach system</a>.</li>
+<li><strong>Reddit ops.</strong> research and drafts. the humanizer reviews every draft. a person posts.</li>
+<li><strong>GTM infra.</strong> domains and inboxes: checks authentication and warmup, and separates senders that are ready from ones that are held. the steps are in the <a href="../cold-email-sop/">cold email sop</a>.</li>
+</ul>
+<h2>where everything lives</h2>
+<p>keep one home for each kind of information. if two places hold the same thing, they drift apart and the agents start acting on the stale copy.</p>
+<ul>
+<li><strong>Airtable: the live records.</strong> every account, draft and campaign, with a status column. approval lives here too. a draft is approved when its row says so, not when someone says so in a chat.</li>
+<li><strong>GitHub: the rules.</strong> the docs and the skill files. a skill file says how a lane does its job, what it must check, and what it must never do. every agent reads its skill file before it starts work.</li>
+<li><strong>Arnie: the GTM context.</strong> the buyer, the offer, the lists and the campaign. one tool call gives an agent all of it, so it never works from half a brief.</li>
+</ul>
+<h2>how a draft goes out</h2>
+<a href="draft-flow.png"><img src="draft-flow.png" alt="how a draft goes from first version to live" width="1600" loading="lazy"></a>
+<ol>
+<li>Claude Opus writes the draft, using the context from Arnie and the lane's skill file.</li>
+<li>the humanizer reads it. pass or fail, nothing else. a fail goes back to step 1 with the reason.</li>
+<li>Codex checks it: facts against the source, numbers against what we have already said in public, and the lane's rules. a fail goes back to step 1.</li>
+<li>the draft sits in Airtable for a person to read.</li>
+<li>a person approves it, edits it, or rejects it. only an approved row goes out.</li>
+</ol>
+<p>code works the same way. Claude Code writes it, Codex reviews it, and it ships only after the review.</p>
+<h2>the weekly routines</h2>
+<p>three jobs run every week so the setup gets better instead of messier.</p>
+<ul>
+<li><strong>clean up.</strong> tidy the files and the memory: merge duplicate notes, fix stale summaries, and keep the history instead of deleting it.</li>
+<li><strong>learn from the chats.</strong> read the week's chats for the corrections and patterns that keep coming up, then write them into the skill files. only save a lesson if it would change what an agent does next time.</li>
+<li><strong>report.</strong> write one weekly report on what's working in GTM and what isnt, from the real numbers.</li>
+</ul>
+<h2>the rules we run by</h2>
+<ul>
+<li>a saved routine is not proof it ran. check the run, the receipt and the record it changed.</li>
+<li>a number comes from a real source or it doesnt go in. no source means ask, never guess.</li>
+<li>missing access means unknown, not zero.</li>
+<li>having permission to run is not approval to publish. those are two different gates.</li>
+<li>separate planned, built, tested and live. only call something done when it is.</li>
+</ul>
+<h2>start your own with one lane</h2>
+<ol>
+<li>pick the lane where you spend the most time today.</li>
+<li>write its skill file and put it in GitHub (template below).</li>
+<li>make the queue in Airtable with a status column: draft, passed, reviewed, approved, live.</li>
+<li>let your orchestrator run that one lane on a schedule.</li>
+<li>put the humanizer, the reviewer and your own approval between the draft and the post.</li>
+<li>add the weekly clean up, learn and report jobs.</li>
+<li>once it runs a week without you fixing it, add the next lane.</li>
+</ol>
+<pre><code class="language-text"># skill: [lane name]
+
+## job
+[one line: what this lane produces, for whom]
+
+## reads before starting
+- [where the context comes from, for example the campaign in Arnie]
+- [the queue in Airtable and which status to pick up]
+
+## steps
+1. [step]
+2. [step]
+
+## checks before handing over
+- [fact checked against its source]
+- [number already stated in public, or a source for it]
+
+## never
+- post, send or publish
+- invent a number, quote or client name
+- mark its own work approved
+
+## hands over to
+[the next system, and the status it sets in Airtable]
+</code></pre>
+<p>this is a template to fill in, not one of our own skill files.</p>
+  </article>
+  <footer>
+    by <a href="https://x.com/itzSaasified">@itzSaasified</a> &middot; <a href="https://www.arnies.ai">arnies.ai</a>
+  </footer>
+</body>
+</html>
