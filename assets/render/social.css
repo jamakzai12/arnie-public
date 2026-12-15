@@ -1,0 +1,36 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1600px; height: 900px; overflow: hidden; }
+body {
+  font-family: Inter, system-ui, sans-serif;
+  color: #f4f4f4;
+  background: radial-gradient(ellipse at 35% 0%, #2a2414 0%, #121212 45%, #0c0c0c 100%);
+  padding: 58px 72px 0;
+  position: relative;
+}
+h1 { font-size: 90px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; }
+h1 em { font-style: normal; color: #8f8f8f; font-weight: 600; }
+.sub { font-size: 34px; color: #a3a3a3; margin-top: 14px; }
+.panel {
+  margin-top: 36px;
+  background: #151515;
+  border: 2px solid #262626;
+  border-radius: 24px;
+  padding: 24px;
+}
+.tile {
+  background: #1d1d1f;
+  border: 2px solid #2e2e30;
+  border-radius: 18px;
+  padding: 22px 26px;
+}
+.tile b { display: block; font-size: 40px; font-weight: 700; color: #fff; line-height: 1.15; }
+.tile span { display: block; font-size: 27px; color: #a8a8a8; margin-top: 6px; }
+.gold { background: linear-gradient(180deg, #2a2412, #1c180d); border: 2px solid #6b5a26; }
+.gold b, b.gold-text { color: #f0cf7a; }
+.grid { display: grid; gap: 16px; }
+.g3 { grid-template-columns: repeat(3, 1fr); }
+.g5 { grid-template-columns: repeat(5, 1fr); }
+.chip { background: #1d1d1f; border: 2px solid #2e2e30; border-radius: 999px; text-align: center; font-size: 28px; font-weight: 600; padding: 14px 6px; }
+.banner { margin-top: 16px; border-radius: 18px; padding: 18px 26px; font-size: 34px; font-weight: 700; color: #f0cf7a; text-align: center; }
+.handle { position: absolute; right: 72px; bottom: 30px; font-size: 26px; color: #8f8f8f; }
+.bar { position: absolute; left: 72px; bottom: 30px; font-size: 26px; color: #8f8f8f; }

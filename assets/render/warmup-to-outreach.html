@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="diagram.css">
+<style>
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 8px; }
+  .box { padding: 13px 16px; }
+  .box b { font-size: 25px; }
+  .box span { font-size: 20px; }
+  .arrow { font-size: 26px; margin: 5px 0; }
+  .side { font-size: 19px; color: #a1362b; border: 2px dashed #f0b9b2; border-radius: 12px; padding: 8px 12px; margin-top: 8px; background: #fff; }
+</style></head>
+<body>
+  <h1>from account to booked call</h1>
+  <p class="sub">trust first, then volume. nothing sends until the setup is done</p>
+  <div class="cols">
+    <div>
+      <div class="label">set up</div>
+      <div class="box"><b>account comes in</b><span>ID-verified</span></div>
+      <div class="arrow">&darr;</div>
+      <div class="box"><b>6+ months old?</b><span>read from the joined date</span></div>
+      <div class="side">younger: quarantine. unknown: held until you read it</div>
+      <div class="arrow">&darr;</div>
+      <div class="box"><b>own proxy + authenticator</b><span>one proxy per account, same country</span></div>
+      <div class="arrow">&darr;</div>
+      <div class="box"><b>profile fixed</b><span>banner, headline, about, experience</span></div>
+      <div class="arrow">&darr;</div>
+      <div class="box blue"><b>warm-up</b><span>100 rising to 200 connection requests a week, slow speed</span></div>
+    </div>
+    <div>
+      <div class="label">outreach</div>
+      <div class="box"><b>blank invite</b><span>no note</span></div>
+      <div class="arrow">&darr;</div>
+      <div class="box"><b>a real accept</b><span>pending is not connected</span></div>
+      <div class="arrow">&darr;</div>
+      <div class="box"><b>first message</b><span>1 day after the accept. under 350 characters, no links</span></div>
+      <div class="arrow">&darr;</div>
+      <div class="box"><b>one follow up</b><span>7 days later, only if no reply</span></div>
+      <div class="arrow">&darr;</div>
+      <div class="box gold"><b>stop on any reply</b><span>a person takes the conversation</span></div>
+      <div class="side" style="color:#6b5410; border-color:#e7cf86;">a person approves every message before it sends</div>
+    </div>
+  </div>
+  <p class="foot">arnies.ai</p>
+</body></html>
