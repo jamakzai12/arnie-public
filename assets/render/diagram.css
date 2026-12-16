@@ -1,0 +1,33 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+body {
+  width: 800px;
+  font-family: Inter, system-ui, sans-serif;
+  color: #1a1a1a;
+  padding: 36px 32px 32px;
+}
+h1 { font-size: 34px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.2; }
+.sub { font-size: 22px; color: #5c5c5c; margin-top: 6px; }
+.box {
+  border: 2px solid #d9d9d6;
+  background: #f6f6f4;
+  border-radius: 14px;
+  padding: 16px 20px;
+}
+.box b { display: block; font-size: 27px; font-weight: 700; line-height: 1.2; }
+.box span { display: block; font-size: 21px; color: #4a4a4a; margin-top: 4px; line-height: 1.3; }
+.box.dark { background: #1a1a1a; border-color: #1a1a1a; color: #fff; }
+.box.dark span { color: #cfcfcf; }
+.box.blue { background: #eaf1fd; border-color: #b8cdf3; }
+.box.gold { background: #fbf3dc; border-color: #e7cf86; }
+.box.red { background: #fdecea; border-color: #f0b9b2; }
+.label { font-size: 19px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: #6b6b6b; margin: 22px 0 10px; }
+.arrow { text-align: center; font-size: 30px; line-height: 1; color: #9a9a9a; margin: 8px 0; }
+.grid { display: grid; gap: 12px; }
+.g2 { grid-template-columns: 1fr 1fr; }
+.g3 { grid-template-columns: 1fr 1fr 1fr; }
+.chip {
+  border: 2px solid #b8cdf3; background: #eaf1fd; border-radius: 999px;
+  font-size: 23px; font-weight: 600; text-align: center; padding: 10px 8px;
+}
+.foot { font-size: 18px; color: #8a8a8a; text-align: right; margin-top: 18px; }
